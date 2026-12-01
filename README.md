@@ -137,7 +137,7 @@ checkpoint to its generator weights); it is how the sample data was created.
 ## License
 
 This code is released under a [software copyright license for non-commercial scientific research purposes](LICENSE).
-Any commercial use is prohibited; for commercial licensing, contact jalees.nehvi@tu-darmstadt.de.
+Any commercial use is prohibited; for commercial licensing, contact jalees.nehvi@gast.tu-darmstadt.de.
 Third-party components keep their own licenses, listed below.
 
 ## Acknowledgements and licenses
